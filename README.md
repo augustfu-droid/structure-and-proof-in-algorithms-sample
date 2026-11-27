@@ -5,8 +5,10 @@
 
 ![Structure and Proof in Algorithms Preview](docs/media/spia-promo-banner.png)
 
-## Interactive Book Showcase & Free 62-Page Sample PDF
+## Interactive Book Showcase, Free Sample & Complete Edition
 
+- **Buy Complete 2,315-Page Edition (`$29`, DRM-Free on Payhip):** https://payhip.com/b/vo0EX
+- **Kestrel DevTools Digital Store:** https://payhip.com/kestreldevtools
 - **Live Bilingual Showcase & Searchable 56-Unit Syllabus:** https://augustfu-droid.github.io/structure-and-proof-in-algorithms-sample/
 - **Direct Free 62-Page Sample PDF Download:** [Structure-and-Proof-in-Algorithms-Free-Sample.pdf](https://augustfu-droid.github.io/structure-and-proof-in-algorithms-sample/Structure-and-Proof-in-Algorithms-Free-Sample.pdf)
 
